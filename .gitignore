@@ -1,0 +1,47 @@
+# Environment
+.env
+*.env.local
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.so
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# Model weights (large binary files - store in model registry/S3)
+ai-server/app/models/weights/*.json
+ai-server/app/models/weights/*.txt
+ai-server/app/models/weights/*.pkl
+ai-server/app/models/weights/*.npz
+!ai-server/app/models/weights/.gitkeep
+
+# Docker
+.dockerignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Misc
+*.tmp
+*.swp
